@@ -14,9 +14,9 @@ The Face Detection System is a computer vision-based project designed to automat
   
   CSS
  # Back End
-  Postgresql
+  Python
   
-  Java
+  
   
 
 
