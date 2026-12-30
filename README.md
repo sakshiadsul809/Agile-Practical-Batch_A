@@ -1,7 +1,6 @@
 # Agile-Practical-Batch_A
 It contains practical Assignments,Projects
-# Project Title
-Face Detection System
+# Project Title : Face Detection System
 # Team Members
 - Adsul Sakshi Rohidas
 - Borude Nikita Dattatray
