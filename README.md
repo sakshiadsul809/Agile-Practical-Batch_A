@@ -16,7 +16,7 @@ The Face Detection System is a computer vision-based project designed to automat
  # Back End
   Python
   
-  
+  Mysql
   
 
 
